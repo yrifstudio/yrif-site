@@ -81,8 +81,8 @@ page("music", "music", "Music — YRIF Studio",
  '''<section class="world">
 <div class="rings" aria-hidden="true"><i></i><i></i><i></i><b></b></div>
 <h1>Music</h1>
-<p class="lead">Music made at YRIF Studio.</p>
-<p class="body">Nothing is out yet. The first releases are on their way.</p>
+<p class="lead">Nothing is out yet.</p>
+<p class="body">The first releases are on their way.</p>
 <span class="soon">Coming soon</span>
 </section>''')
 
